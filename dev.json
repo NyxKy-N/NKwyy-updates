@@ -1,9 +1,9 @@
 {
     "channel":  "dev",
-    "versionCode":  100014,
-    "versionName":  "1.0.0-dev.14",
+    "versionCode":  100015,
+    "versionName":  "1.0.0-dev.15",
     "minHostVersion":  "9.6.30",
-    "changelog":  "1. 修复从底部音乐胶囊点击进入播放页时短暂闪现默认红盘黑胶占位图与未美化原生界面的问题（拦截 Fresco RootDrawable 占位红盘缓存，改为切歌/定时动态提取真实封面）\n2. 播放页入场第 0 帧展开前同步执行流光背景、大封面槽位与 Apple Music 控件美化预设，实现帧级无缝过渡",
-    "url":  "https://github.com/NyxKy-N/NKwyy-updates/releases/download/v1.0.0-dev.14/nkwyy-dev-1.0.0-dev.14.apk",
-    "sha256":  "8a97038c61a23413d0cf699c18247d3364c48d173267ebe78469389d030d3967"
+    "changelog":  "1. 修复迷你条放大进入播放页时出现模糊圆形飞跃封面且压住歌名/进度条的问题（拦截圆形裁剪缩略图、锁定静止大封面目标落位）\n2. 播放页入场第 0 帧即铺上与歌曲主色匹配的柔和流光渐变底，配合前 650ms PreDraw 实时压制原生遮罩/999+角标/底部多余图标栏，根除黑→灰→流光三段跳变\n3. 重调胶囊对称居中放大几何参数与持久大圆角过渡，消除右侧竖缝与直角硬切，并增加内容后半段平滑渐入",
+    "url":  "https://github.com/NyxKy-N/NKwyy-updates/releases/download/v1.0.0-dev.15/nkwyy-dev-1.0.0-dev.15.apk",
+    "sha256":  "18d243d1848fc078edd6a0c50088baa4299916b24793a5454d6776e3b3fb7480"
 }
