@@ -1,9 +1,9 @@
 {
     "channel":  "dev",
-    "versionCode":  100012,
-    "versionName":  "1.0.0-dev.12",
+    "versionCode":  100013,
+    "versionName":  "1.0.0-dev.13",
     "minHostVersion":  "9.6.30",
-    "changelog":  "1. 修复退出播放页时推荐页底栏与底部歌曲胶囊共同闪烁的问题\n2. 修复切歌方向（上一首从左进、下一首从右进）并消除封面位残留空框\n3. 修复并升级歌单与二级页「从哪来回哪里去」锚点容器缩放转场\n4. 新增 MiniBar ↔ PlayerActivity 封面共享元素飞跃展开与下拉跟手缩回闭环\n5. 升级歌单内搜索 Top Blur 联动与 Apple Music 极简空状态提示\n6. 新增底栏/顶栏吸附、果冻极限与播放抓手条触觉反馈 (Haptics)\n7. 新增歌词卡拉 OK 柔光高亮与前奏/间奏三点呼吸律动气泡\n8. 新增播放页「全屏艺术」无边框羽化封面模式\n9. 新增歌单标题居中排版开关、一键极简模式、4 套内置预设及剪贴板 JSON 导入导出",
-    "url":  "https://github.com/NyxKy-N/NKwyy-updates/releases/download/v1.0.0-dev.12/nkwyy-dev-1.0.0-dev.12.apk",
-    "sha256":  "32f08dd895b453cc50cd537bda1b12808272b88d6171587f13f86c0cd598f229"
+    "changelog":  "1. 锁死播放页退出时底栏与迷你歌曲胶囊位移/跳动（拦截 applyMinibarAnimation/scaleMinibar/mg0.g 与 translationY/bottomMargin）\n2. 播放页与二级页切换实时透明窗体，彻底根除收缩动画黑屏\n3. 全路径拦截原生推入动画（Instrumentation.execStartActivity + doPendingTransition + overrideActivityTransition）\n4. 完善 MiniBar ↔ 播放页双向锚点展开/缩回闭环（下滑与点击左上角返回键均原路缩回）\n5. 修复歌单/专辑及二级页锚点容器缩放与复用页面重开动画",
+    "url":  "https://github.com/NyxKy-N/NKwyy-updates/releases/download/v1.0.0-dev.13/nkwyy-dev-1.0.0-dev.13.apk",
+    "sha256":  "4fe5dcece24002ab051cfe4a1f36c6c86dda680053138f1292e27e1ca10e6925"
 }
