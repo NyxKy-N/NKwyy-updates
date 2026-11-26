@@ -1,9 +1,9 @@
 {
     "channel":  "dev",
-    "versionCode":  100015,
-    "versionName":  "1.0.0-dev.15",
+    "versionCode":  100016,
+    "versionName":  "1.0.0-dev.16",
     "minHostVersion":  "9.6.30",
-    "changelog":  "1. 修复迷你条放大进入播放页时出现模糊圆形飞跃封面且压住歌名/进度条的问题（拦截圆形裁剪缩略图、锁定静止大封面目标落位）\n2. 播放页入场第 0 帧即铺上与歌曲主色匹配的柔和流光渐变底，配合前 650ms PreDraw 实时压制原生遮罩/999+角标/底部多余图标栏，根除黑→灰→流光三段跳变\n3. 重调胶囊对称居中放大几何参数与持久大圆角过渡，消除右侧竖缝与直角硬切，并增加内容后半段平滑渐入",
-    "url":  "https://github.com/NyxKy-N/NKwyy-updates/releases/download/v1.0.0-dev.15/nkwyy-dev-1.0.0-dev.15.apk",
-    "sha256":  "18d243d1848fc078edd6a0c50088baa4299916b24793a5454d6776e3b3fb7480"
+    "changelog":  "1. 大幅提升音乐胶囊放大进入播放页的 120fps 流畅度：将时间轴改为基于 Choreographer 的限幅步长帧驱动（钳制单帧 dt ≤ 22ms，彻底消除冷启动/ViewStub 膨胀瞬间的跳帧与瞬间突进）\n2. 展开与收起过渡期间为内容层与飞跃封面启用 GPU 硬件离屏缓存图层（LAYER_TYPE_HARDWARE），遮罩改为纯 Alpha 合成（零 CPU onDraw）并按需节流轮廓刷新\n3. 过渡动画期间自动暂停底层 MainActivity / 二级页玻璃逐帧模糊与播放页流体背景微动效，将播放页 PreDraw 改为 WeakReference 缓存命中并跳过重算，消除多路并发 GPU 模糊卡顿",
+    "url":  "https://github.com/NyxKy-N/NKwyy-updates/releases/download/v1.0.0-dev.16/nkwyy-dev-1.0.0-dev.16.apk",
+    "sha256":  "5d66062fa3a75d846e81ffffbe109fa4007b35018d887fc37762d22a349ef003"
 }
