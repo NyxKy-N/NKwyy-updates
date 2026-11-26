@@ -1,0 +1,9 @@
+{
+    "channel":  "dev",
+    "versionCode":  100010,
+    "versionName":  "1.0.0-dev.10",
+    "minHostVersion":  "9.6.30",
+    "changelog":  "1. 修复播放页切歌词时进度条时长被截断的问题\n2. 修复首页与「我的」页面左上角侧边栏图标消失/变形问题\n3. 包含「我的」连续滑动接力、全页渐进高斯模糊与 Apple Music 液态玻璃优化",
+    "url":  "https://github.com/NyxKy-N/NKwyy-updates/releases/download/v1.0.0-dev.10/nkwyy-dev-1.0.0-dev.10.apk",
+    "sha256":  "602f0c3e335d06763bba511788a4b2653b8b5b2c2d32503ed24a74887d5c7291"
+}
