@@ -1,9 +1,9 @@
 {
     "channel":  "dev",
-    "versionCode":  100013,
-    "versionName":  "1.0.0-dev.13",
+    "versionCode":  100014,
+    "versionName":  "1.0.0-dev.14",
     "minHostVersion":  "9.6.30",
-    "changelog":  "1. 锁死播放页退出时底栏与迷你歌曲胶囊位移/跳动（拦截 applyMinibarAnimation/scaleMinibar/mg0.g 与 translationY/bottomMargin）\n2. 播放页与二级页切换实时透明窗体，彻底根除收缩动画黑屏\n3. 全路径拦截原生推入动画（Instrumentation.execStartActivity + doPendingTransition + overrideActivityTransition）\n4. 完善 MiniBar ↔ 播放页双向锚点展开/缩回闭环（下滑与点击左上角返回键均原路缩回）\n5. 修复歌单/专辑及二级页锚点容器缩放与复用页面重开动画",
-    "url":  "https://github.com/NyxKy-N/NKwyy-updates/releases/download/v1.0.0-dev.13/nkwyy-dev-1.0.0-dev.13.apk",
-    "sha256":  "4fe5dcece24002ab051cfe4a1f36c6c86dda680053138f1292e27e1ca10e6925"
+    "changelog":  "1. 修复从底部音乐胶囊点击进入播放页时短暂闪现默认红盘黑胶占位图与未美化原生界面的问题（拦截 Fresco RootDrawable 占位红盘缓存，改为切歌/定时动态提取真实封面）\n2. 播放页入场第 0 帧展开前同步执行流光背景、大封面槽位与 Apple Music 控件美化预设，实现帧级无缝过渡",
+    "url":  "https://github.com/NyxKy-N/NKwyy-updates/releases/download/v1.0.0-dev.14/nkwyy-dev-1.0.0-dev.14.apk",
+    "sha256":  "8a97038c61a23413d0cf699c18247d3364c48d173267ebe78469389d030d3967"
 }
